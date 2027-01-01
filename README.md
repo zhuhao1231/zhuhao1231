@@ -11,9 +11,11 @@
 
 I am a doctoral student at Waseda University, working on economic history.
 
-## Repositories
+## Repository
 
-- [history-research-skills](https://github.com/zhuhao1231/history-research-skills): an agent skill that turns sources on modern Japan and China into data, with every figure and event traced to its page.
+- [research-skills](https://github.com/zhuhao1231/research-skills): agent skills for research.
+  - [Historical source extraction](https://github.com/zhuhao1231/research-skills/blob/main/docs/historical-source-extraction.md#user-content-en): turns printed sources on modern Japan and China into data, with every figure and event traced to its page.
+  - [Research knowledge base](https://github.com/zhuhao1231/research-skills/blob/main/docs/research-knowledge-base.md#user-content-en): keeps, reads, searches and cites research material in any field.
 
 </details>
 
@@ -32,7 +34,9 @@ I am a doctoral student at Waseda University, working on economic history.
 
 ## 仓库
 
-- [history-research-skills](https://github.com/zhuhao1231/history-research-skills#user-content-zh)：AI 技能，把近代中日的史料整理成可以直接用的数据，每个数字、每件事都能查回原书的哪一页。
+- [research-skills](https://github.com/zhuhao1231/research-skills#user-content-zh)：做研究时用的 AI 技能。
+  - [史料提取](https://github.com/zhuhao1231/research-skills/blob/main/docs/historical-source-extraction.md#user-content-zh)：把近代中日的印刷史料整理成可以直接用的数据，每个数字、每件事都能查回原书的哪一页。
+  - [研究知识库](https://github.com/zhuhao1231/research-skills/blob/main/docs/research-knowledge-base.md#user-content-zh)：存放、阅读、检索和引用研究资料，适用于任何领域。
 
 </details>
 
@@ -51,6 +55,8 @@ I am a doctoral student at Waseda University, working on economic history.
 
 ## リポジトリ
 
-- [history-research-skills](https://github.com/zhuhao1231/history-research-skills#user-content-ja)：近代日本と中国の史料を、そのまま使えるデータにする AI エージェント用のスキルです。どの数値も出来事も、原本の何ページにあるかをたどれます。
+- [research-skills](https://github.com/zhuhao1231/research-skills#user-content-ja)：研究に使う AI エージェント用のスキル集です。
+  - [史料データ抽出](https://github.com/zhuhao1231/research-skills/blob/main/docs/historical-source-extraction.md#user-content-ja)：近代日本と中国の印刷史料を、そのまま使えるデータにします。どの数値も出来事も、原本のページまでたどれます。
+  - [研究ナレッジベース](https://github.com/zhuhao1231/research-skills/blob/main/docs/research-knowledge-base.md#user-content-ja)：研究資料を保管し、読み、検索し、引用します。分野は問いません。
 
 </details>
